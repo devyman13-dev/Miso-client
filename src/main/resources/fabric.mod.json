@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "spearlunge",
+  "version": "1.0.0",
+  "name": "Spear Lunge",
+  "description": "Singleplayer-only spear lunge macro with an in-game menu.",
+  "environment": "client",
+  "mixins": ["spearlunge.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
